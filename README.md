@@ -37,7 +37,8 @@ Position Service
        v
 GET /position
 
-Why HTTP?
+
+##Why HTTP?
 
 I used HTTP because it is simple, easy to test locally, and does not require any external infrastructure such as Redis or Kafka.
 
